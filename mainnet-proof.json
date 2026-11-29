@@ -1,0 +1,13 @@
+{
+  "protocol": "AgentCloak",
+  "version": "0.1.0",
+  "network": "stellar-mainnet-protocol-30",
+  "txHash": "8dc7fe91ca99fd8b4955a5de28414ab8be153b316837a0d848bdb934d3f83c46",
+  "ledger": 65731053,
+  "memo": "cloak-pay-mx1l40ee",
+  "employer": "GBHM5SCH2R5W5S63HVMQCXOFGCEXPSE2KL4GYRJY7GRTL4MYDB6M2CKY",
+  "beneficiary": "GBHRSZLBJNR32ERCZT6PE3HJVVQGXT5KWQXGL5SVEPJXUQUDXSDBCWVE",
+  "batchCommitmentHash": "48961a08b612eb1c84faea54c07f432c0abe068eceb774ee7d952fac574da6fd",
+  "totalShieldedVolumeUsdc": 11760,
+  "timestamp": "2026-11-29T08:35:56.074Z"
+}
