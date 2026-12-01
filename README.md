@@ -142,3 +142,15 @@ Explore the live interactive simulator dApp:
 ## 📄 License
 
 MIT © [SparkySolutions](https://github.com/SorobanAgents)
+
+## Live Soroban Protocol 30 Deployment (Testnet)
+
+- **Contract ID:** `CB4XEWJJH7FO2JMIXEM3BNDIVFXEZTJ5Z3AJRLEBTAXH6V4S3VDWXR6S`
+- **Explorer:** https://stellar.expert/explorer/testnet/contract/CB4XEWJJH7FO2JMIXEM3BNDIVFXEZTJ5Z3AJRLEBTAXH6V4S3VDWXR6S
+- **SAC Token (Testnet XLM):** `CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC`
+- **WASM SHA-256:** `120c58aff3848dfb4ac8894e99d06a8dade7e26c9d4e29f45e04ae2bedcf1ecf` (20.20 KB)
+
+### Verified Live Transactions
+- `createBatchTx`: `ff6dd95d99b6c1fcbb4c52260c177e3869667d47292c9e097917563ccc39d4a2`
+- `dispatchPaymentTx`: `c15400eb9ceb599f434c898db0e40601a7f28822c311a9f54b45aebca485eb35`
+- `verifyComplianceTx`: `c78710fc16aebf659b7a9e447c4eb11a3536bb9483885957a78ffd9be9d22cc9`

@@ -1,0 +1,15 @@
+{
+  "contractId": "CB4XEWJJH7FO2JMIXEM3BNDIVFXEZTJ5Z3AJRLEBTAXH6V4S3VDWXR6S",
+  "wasmHashHex": "120c58aff3848dfb4ac8894e99d06a8dade7e26c9d4e29f45e04ae2bedcf1ecf",
+  "wasmSizeKb": "20.20",
+  "uploadTxHash": "9e2fee2724c0a4f5aefcc77d1756969226ab16c12c8f64709c2f724777552116",
+  "createTxHash": "2ed6f8587ce27ba8b2080635be627c7d2f086f6e2d4eb4b93b9204a168fa66cf",
+  "network": "Stellar Testnet",
+  "tokenAddress": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "explorerUrl": "https://stellar.expert/explorer/testnet/contract/CB4XEWJJH7FO2JMIXEM3BNDIVFXEZTJ5Z3AJRLEBTAXH6V4S3VDWXR6S",
+  "verifiedTxs": {
+    "createBatchTx": "ff6dd95d99b6c1fcbb4c52260c177e3869667d47292c9e097917563ccc39d4a2",
+    "dispatchPaymentTx": "c15400eb9ceb599f434c898db0e40601a7f28822c311a9f54b45aebca485eb35",
+    "verifyComplianceTx": "c78710fc16aebf659b7a9e447c4eb11a3536bb9483885957a78ffd9be9d22cc9"
+  }
+}
