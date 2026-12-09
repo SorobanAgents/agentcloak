@@ -7,7 +7,7 @@
   "types": "dist/index.d.ts",
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "test": "node test/test-agentcloak.js",
+    "test": "node test/test-agentcloak.js && node test/test-tax-withholding.js",
     "verify:mainnet": "npx tsx scripts/verify-mainnet-agentcloak.ts"
   },
   "keywords": [
